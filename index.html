@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Guess the Number</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Guess the Number Game</h2>
+  <p>Number 1 se 10 ke darmiyan hai. Guess karo!</p>
+
+  <script>
+    var userGuess = prompt("1 se 10 ke darmiyan number guess karo:");
+    userGuess = Number(userGuess);
+    var randomNumber = Math.floor(Math.random() * 10) + 1;
+
+    if (userGuess === randomNumber) {
+      console.log(" Mubarak ho! Correct guess.");
+      alert("Mubarak ho! Correct guess.");
+    } 
+    else if (userGuess > randomNumber) {
+      console.log("Too High! Thora chhota number try karo.");
+      alert("Too High! Thora chhota number try karo.");
+    } 
+    else if (userGuess < randomNumber) {
+      console.log("Too Low! Thora bara number try karo.");
+      alert("Too Low! Thora bara number try karo.");
+    } 
+    else {
+      console.log("Invalid input!");
+      alert("Please sahi number enter karo.");
+    }
+
+    console.log("Random Number tha:  "+ " " + randomNumber);
+    alert("Random Number tha: " + randomNumber)
+  </script>
+
+</body>
+</html>
